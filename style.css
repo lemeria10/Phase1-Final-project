@@ -1,0 +1,90 @@
+/* General body style */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Container card */
+.container {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #ffd700;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  flex-direction: column; /* vertical layout */
+  gap: 15px; /* space between buttons */
+}
+
+/* General button style */
+.buttons button {
+  padding: 15px 0;
+  font-size: 20px; /* slightly bigger font */
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #fff;
+}
+
+/* Individual button colors */
+#newAccBtn {
+  background-color: #ff5722; /* orange */
+}
+
+#logInBtn {
+  background-color: #4caf50; /* green */
+}
+
+#depositBtn {
+  background-color: #2196f3; /* blue */
+}
+
+#withdrawBtn {
+  background-color: #f44336; /* red */
+}
+
+#balanceBtn {
+  background-color: #9c27b0; /* purple */
+}
+
+#logoutBtn {
+  background-color: #607d8b; /* gray-blue */
+}
+
+/* Hover effects for all buttons */
+.buttons button:hover {
+  filter: brightness(110%);
+  transform: scale(1.05);
+}
+
+/* Message display */
+.message {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  min-height: 50px;
+  font-size: 18px;
+  word-wrap: break-word;
+}
